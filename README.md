@@ -57,7 +57,7 @@
 
 <img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.gif"/>
 
-- 🎓 Graduated in BS Computer Science 2026
+- 🎓 Graduated in BS Computer Science.
 - 💼 Frontend Developer Intern @ **Spadasoft**, Lahore
 - 🏗️ Building **Sportrix** — an AI-powered sports management platform (MERN + Socket.io + Google Gemini AI) as my Final Year Project
 - 🧠 MERN Stack Developer with a strong pull toward **UI/UX design** and dark, visually rich interfaces
@@ -220,7 +220,7 @@ Dark, ember-accented design system, Framer Motion animations, rotating developer
 
 <img align="right" width="260" src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.gif"/>
 
-- 🚀 Building scalable, senior-grade MERN applications
+- 🚀 Building scalable, senior-grade FULL stack applications
 - 🤖 Deepening AI integration patterns (Gemini, prompt engineering)
 - ⚡ Studying system design & real-time architecture
 - 🧪 Leveling up on testing & CI/CD pipelines
