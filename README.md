@@ -1,70 +1,248 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Thanks for visiting" xmlns:c2pa="http://c2pa.org/manifest">
-<title>Thanks for visiting</title>
-<defs>
-<clipPath id="card"><rect width="1000" height="240" rx="18"/></clipPath>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#302B63"/><stop offset=".6" stop-color="#1B1035"/><stop offset="1" stop-color="#0F0C29"/></linearGradient>
-<linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="700" y2="0"><stop offset="0" stop-color="#00F0FF"/><stop offset=".5" stop-color="#d7c2ff"/><stop offset="1" stop-color="#00F0FF"/></linearGradient>
-<linearGradient id="bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00F0FF"/><stop offset=".5" stop-color="#8A2BE2"/><stop offset="1" stop-color="#00F0FF"/></linearGradient>
-<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3d7a"/><stop offset="1" stop-color="#1b1035"/></linearGradient>
-<filter id="tglow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<div align="center">
 
-<linearGradient id="jb" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#00F0FF" stop-opacity=".85"/>
-  <stop offset="1" stop-color="#8A2BE2" stop-opacity=".35"/>
-</linearGradient>
-<linearGradient id="gf" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#FFD54A"/><stop offset=".55" stop-color="#FF9F1C"/><stop offset="1" stop-color="#FF6B1A"/>
-</linearGradient>
-<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-  <feGaussianBlur stdDeviation="3" result="b"/>
-  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<g id="jelly" filter="url(#glow)">
-  <g fill="none" stroke="#7df9ff" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"><path d="M-20 4 Q-27 24 -18 44 T-20 76"><animate attributeName="d" values="M-20 4 Q-27 24 -18 44 T-20 76;M-20 4 Q-13 24 -22 44 T-18 76;M-20 4 Q-27 24 -18 44 T-20 76" dur="3.2s" begin="-0.0s" repeatCount="indefinite"/></path><path d="M-10 4 Q-17 24 -8 44 T-10 88"><animate attributeName="d" values="M-10 4 Q-17 24 -8 44 T-10 88;M-10 4 Q-3 24 -12 44 T-8 88;M-10 4 Q-17 24 -8 44 T-10 88" dur="3.2s" begin="-0.7s" repeatCount="indefinite"/></path><path d="M0 4 Q-7 24 2 44 T0 82"><animate attributeName="d" values="M0 4 Q-7 24 2 44 T0 82;M0 4 Q7 24 -2 44 T2 82;M0 4 Q-7 24 2 44 T0 82" dur="3.2s" begin="-1.4s" repeatCount="indefinite"/></path><path d="M10 4 Q3 24 12 44 T10 90"><animate attributeName="d" values="M10 4 Q3 24 12 44 T10 90;M10 4 Q17 24 8 44 T12 90;M10 4 Q3 24 12 44 T10 90" dur="3.2s" begin="-2.1s" repeatCount="indefinite"/></path><path d="M20 4 Q13 24 22 44 T20 74"><animate attributeName="d" values="M20 4 Q13 24 22 44 T20 74;M20 4 Q27 24 18 44 T22 74;M20 4 Q13 24 22 44 T20 74" dur="3.2s" begin="-2.8s" repeatCount="indefinite"/></path></g>
-  <g>
-    <animateTransform attributeName="transform" type="scale" values="1 1;1.1 .88;1 1" keyTimes="0;.4;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="2.6s" repeatCount="indefinite"/>
-    <path d="M-30 0 C-32 -44 32 -44 30 0 C20 7 10 -3 0 6 C-10 -3 -20 7 -30 0Z" fill="url(#jb)" stroke="#9ff8ff" stroke-opacity=".65" stroke-width="1"/>
-    <ellipse cx="-6" cy="-22" rx="14" ry="8" fill="#fff" fill-opacity=".2"/>
-    <circle cx="10" cy="-12" r="2.2" fill="#fff" fill-opacity=".45"/><circle cx="-14" cy="-8" r="1.6" fill="#fff" fill-opacity=".4"/>
-  </g>
-</g>
-<g id="gold" filter="url(#glow)">
-  <g transform="translate(-28 0)">
-    <g><animateTransform attributeName="transform" type="rotate" values="-16;16;-16" dur=".9s" repeatCount="indefinite"/>
-      <path d="M0 0 C-14 -20 -34 -24 -32 0 C-34 24 -14 20 0 0Z" fill="#FF8A1C" fill-opacity=".9"/>
-      <path d="M0 0 C-12 -10 -24 -12 -26 0 C-24 12 -12 10 0 0Z" fill="#FFD54A" fill-opacity=".55"/>
-    </g>
-  </g>
-  <path d="M-8 -14 C2 -36 22 -32 24 -12Z" fill="#FF9F1C" fill-opacity=".85"/>
-  <ellipse cx="0" cy="0" rx="32" ry="17" fill="url(#gf)"/>
-  <path d="M-12 -10 C0 -16 14 -12 18 -4" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
-  <g><animateTransform attributeName="transform" type="rotate" values="0 -2 4;-18 -2 4;0 -2 4" dur=".9s" repeatCount="indefinite"/>
-    <path d="M-2 4 C6 20 18 18 20 8 C12 8 6 6 -2 4Z" fill="#FF7A18" fill-opacity=".95"/></g>
-  <circle cx="21" cy="-4" r="4.2" fill="#fff"/><circle cx="22.2" cy="-4" r="2.2" fill="#1b1035"/>
-</g>
+<!-- Animated underwater hero: jellyfish, goldfish, tang, fish school, bubbles (assets/ocean-hero.svg) -->
+<img src="./assets/ocean-hero.svg" alt="Zain Ul Abideen, Full Stack Developer. Animated underwater scene with jellyfish and goldfish." width="100%"/>
 
-</defs>
-<g clip-path="url(#card)">
-<rect width="1000" height="240" fill="url(#bg)"/>
+<!-- Multi-line animated typing intro -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?lines=%F0%9F%94%A5+Forging+Full+Stack+Apps+with+MERN+%26+AI;%E2%9A%A1+Full+Stack+Engineer+%40+Spadasoft;%F0%9F%8E%93+Graduated+in+BS+CS+%E2%80%94+University+of+Agriculture%2C+Faisalabad;%F0%9F%8C%99+Dark+UI+%2B+Neon+Accents+%2B+Motion-Driven+Interfaces&font=Fira+Code&center=true&width=820&height=50&color=00F0FF&vCenter=true&size=22&pause=1400&background=00000000" alt="Typing SVG" />
+</a>
 
-<linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ff8ff" stop-opacity=".2"/><stop offset="1" stop-color="#9ff8ff" stop-opacity="0"/></linearGradient>
-<g>
- <polygon points="150,0 230,0 360,240 180,240" fill="url(#ray)"><animate attributeName="opacity" values=".1;.45;.1" dur="7s" repeatCount="indefinite"/></polygon>
- <polygon points="480,0 545,0 705,240 520,240" fill="url(#ray)"><animate attributeName="opacity" values=".08;.38;.08" dur="9s" begin="-3s" repeatCount="indefinite"/></polygon>
- <polygon points="770,0 820,0 960,240 800,240" fill="url(#ray)"><animate attributeName="opacity" values=".1;.42;.1" dur="8s" begin="-5s" repeatCount="indefinite"/></polygon>
-</g>
-<circle cx="483" cy="260" r="6" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="14s" begin="-7s" repeatCount="indefinite"/><animate attributeName="cx" values="483;475;487;479;483" dur="14s" begin="-7s" repeatCount="indefinite"/></circle><circle cx="209" cy="260" r="6" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="14s" begin="-10s" repeatCount="indefinite"/><animate attributeName="cx" values="209;201;213;205;209" dur="14s" begin="-10s" repeatCount="indefinite"/></circle><circle cx="116" cy="260" r="5" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="11s" begin="-2s" repeatCount="indefinite"/><animate attributeName="cx" values="116;104;122;110;116" dur="11s" begin="-2s" repeatCount="indefinite"/></circle><circle cx="571" cy="260" r="2" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="13s" begin="-7s" repeatCount="indefinite"/><animate attributeName="cx" values="571;563;575;567;571" dur="13s" begin="-7s" repeatCount="indefinite"/></circle><circle cx="658" cy="260" r="2" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="15s" begin="-2s" repeatCount="indefinite"/><animate attributeName="cx" values="658;646;664;652;658" dur="15s" begin="-2s" repeatCount="indefinite"/></circle><circle cx="56" cy="260" r="3" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="10s" begin="-9s" repeatCount="indefinite"/><animate attributeName="cx" values="56;44;62;50;56" dur="10s" begin="-9s" repeatCount="indefinite"/></circle><circle cx="816" cy="260" r="5" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="12s" begin="-7s" repeatCount="indefinite"/><animate attributeName="cx" values="816;808;820;812;816" dur="12s" begin="-7s" repeatCount="indefinite"/></circle><circle cx="551" cy="260" r="3" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="11s" begin="-7s" repeatCount="indefinite"/><animate attributeName="cx" values="551;539;557;545;551" dur="11s" begin="-7s" repeatCount="indefinite"/></circle><circle cx="698" cy="260" r="2" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="14s" begin="-10s" repeatCount="indefinite"/><animate attributeName="cx" values="698;706;694;702;698" dur="14s" begin="-10s" repeatCount="indefinite"/></circle><circle cx="436" cy="260" r="6" fill="#9ff8ff" fill-opacity=".08" stroke="#9ff8ff" stroke-opacity=".55" stroke-width="1"><animate attributeName="cy" values="260;-20" dur="8s" begin="-4s" repeatCount="indefinite"/><animate attributeName="cx" values="436;444;432;440;436" dur="8s" begin="-4s" repeatCount="indefinite"/></circle>
-<g opacity="1"><g><animateTransform attributeName="transform" type="translate" values="120 40;132 28;120 40" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="11s" begin="-2s" repeatCount="indefinite"/><g transform="scale(0.9)"><use href="#jelly" xlink:href="#jelly"/></g></g></g>
-<g opacity="1"><g><animateTransform attributeName="transform" type="translate" values="880 34;868 20;880 34" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="12s" begin="-6s" repeatCount="indefinite"/><g transform="scale(1.0)"><use href="#jelly" xlink:href="#jelly"/></g></g></g>
-<g opacity="1"><g><animateTransform attributeName="transform" type="translate" values="-120 48;1120 48" dur="30s" begin="-10s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 6;0 0" dur="4s" repeatCount="indefinite"/><g transform="scale(0.7 0.7)"><use href="#gold" xlink:href="#gold"/></g></g></g></g>
-<g opacity="0.9"><g><animateTransform attributeName="transform" type="translate" values="1120 186;-120 186" dur="36s" begin="-22s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 6;0 0" dur="4.5s" repeatCount="indefinite"/><g transform="scale(-0.6 0.6)"><use href="#gold" xlink:href="#gold"/></g></g></g></g>
-<path d="M0 240 L0 214 Q250 196 500 212 T1000 206 L1000 240Z" fill="url(#sand)"/>
-<path d="M0 214 Q250 196 500 212 T1000 206" fill="none" stroke="#FFD54A" stroke-opacity=".18" stroke-width="2"/>
-<g transform="translate(46 232)"><g><animateTransform attributeName="transform" type="skewX" values="-7;7;-7" dur="4.5s" begin="0s" repeatCount="indefinite"/><path d="M0 0 C-14 -30 14 -60 0 -90 C-10 -108 6 -114 0 -120" fill="none" stroke="#19d3a2" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/></g></g><g transform="translate(76 232)"><g><animateTransform attributeName="transform" type="skewX" values="-7;7;-7" dur="5.2s" begin="-1.5s" repeatCount="indefinite"/><path d="M0 0 C-14 -22 14 -45 0 -67 C-10 -81 6 -85 0 -90" fill="none" stroke="#8A2BE2" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/></g></g><g transform="translate(118 232)"><g><animateTransform attributeName="transform" type="skewX" values="-7;7;-7" dur="4.8s" begin="-2.5s" repeatCount="indefinite"/><path d="M0 0 C-14 -35 14 -70 0 -105 C-10 -126 6 -133 0 -140" fill="none" stroke="#19d3a2" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/></g></g>
-<g transform="translate(884 232)"><g><animateTransform attributeName="transform" type="skewX" values="-7;7;-7" dur="5.0s" begin="-1s" repeatCount="indefinite"/><path d="M0 0 C-14 -32 14 -65 0 -97 C-10 -117 6 -123 0 -130" fill="none" stroke="#19d3a2" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/></g></g><g transform="translate(930 232)"><g><animateTransform attributeName="transform" type="skewX" values="-7;7;-7" dur="4.4s" begin="-3s" repeatCount="indefinite"/><path d="M0 0 C-14 -23 14 -47 0 -71 C-10 -85 6 -90 0 -95" fill="none" stroke="#8A2BE2" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/></g></g><g transform="translate(962 232)"><g><animateTransform attributeName="transform" type="skewX" values="-7;7;-7" dur="5.4s" begin="-0.5s" repeatCount="indefinite"/><path d="M0 0 C-14 -31 14 -62 0 -93 C-10 -112 6 -118 0 -125" fill="none" stroke="#19d3a2" stroke-width="7" stroke-linecap="round" stroke-opacity=".85"/></g></g>
-<g transform="translate(220 222)" stroke="#ff5fa2" stroke-width="6" stroke-linecap="round" fill="#ff5fa2"><path d="M0 0 L0 -32 M0 -16 L-13 -30 M0 -22 L13 -36" fill="none"/><circle cx="0" cy="-34" r="4"/><circle cx="-13" cy="-32" r="3.5"/><circle cx="13" cy="-38" r="3.5"/></g><g transform="translate(250 226)" stroke="#b388ff" stroke-width="6" stroke-linecap="round" fill="#b388ff"><path d="M0 0 L0 -32 M0 -16 L-13 -30 M0 -22 L13 -36" fill="none"/><circle cx="0" cy="-34" r="4"/><circle cx="-13" cy="-32" r="3.5"/><circle cx="13" cy="-38" r="3.5"/></g><g transform="translate(770 222)" stroke="#ff5fa2" stroke-width="6" stroke-linecap="round" fill="#ff5fa2"><path d="M0 0 L0 -32 M0 -16 L-13 -30 M0 -22 L13 -36" fill="none"/><circle cx="0" cy="-34" r="4"/><circle cx="-13" cy="-32" r="3.5"/><circle cx="13" cy="-38" r="3.5"/></g><g transform="translate(742 226)" stroke="#00F0FF" stroke-width="6" stroke-linecap="round" fill="#00F0FF"><path d="M0 0 L0 -32 M0 -16 L-13 -30 M0 -22 L13 -36" fill="none"/><circle cx="0" cy="-34" r="4"/><circle cx="-13" cy="-32" r="3.5"/><circle cx="13" cy="-38" r="3.5"/></g>
-<text x="500" y="116" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" fill="url(#tg)" filter="url(#tglow)">Thanks for visiting!</text>
-<text x="500" y="156" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" letter-spacing="3" fill="#e6e1ff" fill-opacity=".9">LET'S BUILD SOMETHING FIRE</text>
-</g>
-<rect x="1" y="1" width="998" height="238" rx="17" fill="none" stroke="url(#bd)" stroke-width="2" stroke-opacity=".8"/>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMWY3MTNmYy1mNWZlLTQxMmYtODE0ZC03ODY1NmY3MTdjYzAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaILv+MMclWiU/6yZgkARDfUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNmQ1YjhlMy00OWE3LTRiNDMtOWMzZC00NWI5MmFmYTJlNGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNocws30GyBLZ95d7EDA9DqmwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+NM/bb8bVCMNDLMPPkk2yneyVUKrlJSO29Q5pAZW+SqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNBmHLy2Qch+6ez+iUN8Jb4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDeQ+mO7CGEKdm7FbLdwy3UKi1SZAF8Xeq4YXi8k5RnQZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTX5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIxZjcxM2ZjLWY1ZmUtNDEyZi04MTRkLTc4NjU2ZjcxN2NjMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZhZWI5MzdlLTEzMGUtNDc2MS04N2M2LTk4MDRmNDI4OTg1MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD40z9tvxtUIw0Msw8+STbKd7JVQquUlI7b1DmkBlb5KqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggxYJSmbOXhlHx3SvgzcBNcrOg5p10+u9QrJMMVOq7AD2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggrztVoGzsHf1zJ/S+y64J0VHkn5on2/f4PyiOrBhcx1J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAEI7N3M5t6dhqcruPu7+etGVykKo8iOKxG+eIqo3phF3asBRxqhYgSC82t3+0JcQ6+OYedI48f1giXLa7nkERo=</c2pa:manifest></metadata></svg>
+<img src="./assets/ocean-divider.svg" width="100%" alt=""/>
+
+<!-- Floating wave hand + a second, faster live-coding gif for energy -->
+<table>
+<tr>
+<td width="33%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/238200622-0b4dd8fa-a8f6-4d1e-a3c2-1e9d6e6e83fd.gif" width="55"/>
+<br/>
+<sub>Hey, I'm Zain — welcome!</sub>
+</td>
+<td width="34%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="260"/>
+</td>
+<td width="33%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="180"/>
+<br/>
+<sub>always building something 🔥</sub>
+</td>
+</tr>
+</table>
+
+<!-- Animated stat strip -->
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=00F0FF&style=for-the-badge" alt="profile views"/>
+<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge&color=8A2BE2"/>
+<img src="https://img.shields.io/badge/Available_for-Freelance-00F0FF?style=for-the-badge&logo=statuspage&logoColor=white"/>
+
+<br/><br/>
+
+<!-- Animated floating tech icon strip -->
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,mongodb,socketio,figma&theme=dark&perline=10" alt="tech icons"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-8A2BE2?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
+
+</div>
+
+<img src="./assets/ocean-divider.svg" width="100%" alt=""/>
+
+## 👋 About Me
+
+<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.gif"/>
+
+- 🎓 Graduated in BS Computer Science.
+- 💼 Frontend Developer Intern @ **Spadasoft**, Lahore
+- 🏗️ Building **Sportrix** — an AI-powered sports management platform (MERN + Socket.io + Google Gemini AI) as my Final Year Project
+- 🧠 MERN Stack Developer with a strong pull toward **UI/UX design** and dark, visually rich interfaces
+- 🌱 Currently deepening senior-level engineering skills — real-time architecture, caching, multi-tenancy, testing, CI/CD
+- ⚡ Fun fact: I care as much about how the code *looks in the UI* as how it runs
+
+<br clear="right"/>
+
+<img src="./assets/ocean-divider.svg" width="100%" alt=""/>
+
+## 🛠️ Tech Stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+**Database**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Cloud & DevOps**
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+
+**AI / Tools**
+
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+<img src="./assets/ocean-divider.svg" width="100%" alt=""/>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏆 Sportrix
+**AI-powered sports club & tournament management**
+Real-time WebSocket live scoring (Socket.io), Gemini-powered match reports, club/tournament management, role-based dashboards.
+
+`React` `Node.js` `MongoDB` `Socket.io` `Gemini AI`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
+[![GitHub](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+<td width="50%">
+
+### 🔥 MEMEFORGE
+**Canvas-based browser meme creation tool**
+Foundry-styled dark UI, custom drawing tools (pen, pencil, highlighter, blur), layered canvas editing.
+
+`JavaScript` `Canvas API` `CSS`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
+[![GitHub](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📝 NoteForge
+**Full-stack AI notes app**
+TipTap rich text editor, Zustand state management, Gemini-assisted writing, dual-accent design system for human vs. AI actions.
+
+`Next.js 15` `MongoDB` `TipTap` `Zustand` `Gemini AI`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
+[![GitHub](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+<td width="50%">
+
+### ⚔️ TeamFlow
+**Real-time collaborative task manager**
+MERN + Socket.io, Kanban board, JWT auth, live presence tracking, activity feed, role-ranked membership.
+
+`MERN` `Socket.io` `JWT` `Kanban`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
+[![GitHub](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🔨 DayCraft — Task Forge
+**Forge/fire-themed task management app**
+Neon ember aesthetic, iterative UI polish, structured task workflows.
+
+`React` `Tailwind` `Framer Motion`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
+[![GitHub](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+<td width="50%">
+
+### 🎨 Portfolio Website
+**Personal developer portfolio**
+Dark, ember-accented design system, Framer Motion animations, rotating developer-identity taglines.
+
+`React` `Vite` `Framer Motion` `Tailwind`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
+[![GitHub](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](#)
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/ocean-divider.svg" width="100%" alt=""/>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zainranadev-5097s&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=00F0FF&icon_color=00F0FF&text_color=c9d1d9"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zainranadev-5097s&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=00F0FF&text_color=c9d1d9"/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=zainranadev&theme=tokyonight&hide_border=true&background=00000000&ring=00F0FF&fire=8A2BE2&currStreakLabel=00F0FF"/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=zainranadev&theme=react-dark&hide_border=true&bg_color=00000000&color=00F0FF&line=8A2BE2&point=ffffff&area=true"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=zainranadev&theme=darkhub&no-frame=true&margin-w=10&column=7"/>
+
+</div>
+
+<!-- Animated contribution snake -->
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+<img src="./assets/ocean-divider.svg" width="100%" alt=""/>
+
+## 🎯 Current Focus
+
+<img align="right" width="260" src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.gif"/>
+
+- 🚀 Building scalable, senior-grade FULL stack applications
+- 🤖 Deepening AI integration patterns (Gemini, prompt engineering)
+- ⚡ Studying system design & real-time architecture
+- 🧪 Leveling up on testing & CI/CD pipelines
+- 🌍 Preparing for full-stack developer interviews
+
+<br clear="right"/>
+
+<img src="./assets/ocean-divider.svg" width="100%" alt=""/>
+
+<div align="center">
+
+### 💬
+> *"Programs must be written for people to read, and only incidentally for machines to execute."* — Harold Abelson
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/YOUR_LEETCODE)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/YOUR_TWITTER)
+
+<br/>
+
+<!-- Animated seabed footer: turtle, crab, jellyfish, goldfish (assets/ocean-footer.svg) -->
+<img src="./assets/ocean-footer.svg" alt="Thanks for visiting! Animated seabed with a turtle, crab, jellyfish and goldfish." width="100%"/>
+
+</div>
